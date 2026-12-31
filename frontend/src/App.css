@@ -1,0 +1,434 @@
+/* Global defaults */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Main page layout */
+.app-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  width: 100%;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+/* Sidebar */
+.sidebar {
+  padding: 28px 14px;
+  color: #ffffff;
+  background: #06284f;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 14px 36px;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.logo-mark {
+  color: #60a5fa;
+  font-size: 22px;
+}
+
+.sidebar-navigation {
+  display: grid;
+  gap: 10px;
+}
+
+.navigation-button {
+  padding: 14px 16px;
+  color: #ffffff;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+}
+
+.navigation-button:hover,
+.navigation-button.active {
+  background: #164979;
+}
+
+/* Main content */
+.main-content {
+  min-width: 0;
+  padding: 28px 40px;
+}
+
+.page-header {
+  margin-bottom: 26px;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 30px;
+}
+
+/* Summary cards */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(170px, 1fr));
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  display: grid;
+  gap: 10px;
+  min-height: 140px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgb(15 23 42 / 5%);
+}
+
+.metric-card span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.metric-card strong {
+  color: #0f172a;
+  font-size: 28px;
+}
+
+.positive,
+.metric-card strong.positive {
+  color: #15803d;
+}
+
+.negative {
+  color: #dc2626;
+}
+
+/* Table and vehicle details containers */
+.table-card,
+.details-card {
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgb(15 23 42 / 5%);
+}
+
+/* Search and filter controls */
+.table-toolbar {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table-toolbar input,
+.table-toolbar select {
+  height: 42px;
+  padding: 0 14px;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+}
+
+.table-toolbar input {
+  width: 280px;
+}
+
+/* Vehicle table */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 15px;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+td {
+  color: #0f172a;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+.vehicle-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.vehicle-cell img {
+  width: 84px;
+  height: 54px;
+  flex-shrink: 0;
+  object-fit: cover;
+  background: #e2e8f0;
+  border-radius: 6px;
+}
+
+.vehicle-cell div {
+  display: grid;
+  gap: 4px;
+}
+
+.vehicle-cell span {
+  color: #475569;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: #dcfce7;
+  border-radius: 6px;
+}
+
+.details-button {
+  padding: 8px 13px;
+  color: #075aca;
+  background: #ffffff;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+}
+
+.details-button:hover {
+  color: #ffffff;
+  background: #075aca;
+}
+
+/* Vehicle details */
+.details-card {
+  padding: 25px;
+}
+
+.back-button {
+  padding: 0;
+  color: #2563eb;
+  background: transparent;
+  border: 0;
+}
+
+.details-heading {
+  margin: 24px 0;
+}
+
+.details-heading h2 {
+  margin: 18px 0 8px;
+  color: #0f172a;
+}
+
+.details-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Full vehicle image */
+.details-images {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 28px 0;
+}
+
+.details-images img {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain;
+  object-position: center;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+/* Vehicle information grid */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: #e2e8f0;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.details-grid > div {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  min-width: 0;
+  padding: 18px;
+  background: #ffffff;
+}
+
+.details-grid span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.details-grid strong {
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.details-grid strong.positive {
+  color: #15803d;
+}
+
+.details-grid strong.negative {
+  color: #dc2626;
+}
+
+.details-link {
+  color: #075aca;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.details-link:hover {
+  text-decoration: underline;
+}
+
+/* Repair expenses and notes */
+.expense-section,
+.notes-section {
+  margin-top: 24px;
+}
+
+.expense-section h3,
+.notes-section h3 {
+  color: #0f172a;
+}
+
+.expense-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.expense-row > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.expense-row > div strong {
+  margin: 0;
+  color: #1e293b;
+  text-align: left;
+}
+
+.expense-row > div span {
+  display: block;
+  margin: 6px 0 0;
+  padding: 0;
+  color: #64748b;
+  font-size: 11px;
+  text-align: left;
+}
+
+.expense-row > strong {
+  justify-self: end;
+  color: #1e293b;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.notes-section p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Tablet layout */
+@media (max-width: 1050px) {
+  .metrics-grid,
+  .details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 720px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .metrics-grid,
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .table-toolbar {
+    flex-direction: column;
+  }
+
+  .table-toolbar input {
+    width: 100%;
+  }
+}

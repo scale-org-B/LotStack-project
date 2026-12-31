@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 390px;
+  min-height: 520px;
+  margin: 0;
+  color: #172033;
+  background: #f4f7fb;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.extension {
+  min-height: 520px;
+}
+
+.extension-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  color: #ffffff;
+  background: #06284f;
+}
+
+.extension-header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.extension-header p {
+  margin: 3px 0 0;
+  color: #bdd4eb;
+  font-size: 12px;
+}
+
+.refresh-button {
+  padding: 7px 10px;
+  color: #ffffff;
+  background: #174f82;
+  border: 1px solid #4275a5;
+  border-radius: 7px;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.ranking-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: #ffffff;
+  border-bottom: 1px solid #dce4ed;
+}
+
+.ranking-controls label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ranking-controls select {
+  padding: 6px 8px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #bdc9d7;
+  border-radius: 6px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #ffffff;
+  border-bottom: 1px solid #dce4ed;
+}
+
+.summary div {
+  padding: 10px;
+  text-align: center;
+}
+
+.summary strong,
+.summary span {
+  display: block;
+}
+
+.summary strong {
+  font-size: 16px;
+}
+
+.summary span {
+  margin-top: 2px;
+  color: #66768a;
+  font-size: 11px;
+}
+
+.site-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.site-tabs button {
+  padding: 7px 10px;
+  white-space: nowrap;
+  color: #3a4a5e;
+  background: #e7edf4;
+  border: 0;
+  border-radius: 999px;
+}
+
+.site-tabs button.active {
+  color: #ffffff;
+  background: #0b4f8f;
+}
+
+.ranking-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0 10px 12px;
+  list-style: none;
+}
+
+.vehicle-card {
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #dce4ed;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgb(31 50 75 / 7%);
+}
+
+.vehicle-heading {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.rank {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  color: #ffffff;
+  background: #0b4f8f;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.vehicle-name {
+  min-width: 0;
+}
+
+.vehicle-name strong,
+.vehicle-name span {
+  display: block;
+}
+
+.vehicle-name strong {
+  overflow: hidden;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vehicle-name span {
+  margin-top: 2px;
+  color: #68798d;
+  font-size: 11px;
+}
+
+.risk {
+  padding: 4px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.risk-low {
+  color: #11653c;
+  background: #dcf6e8;
+}
+
+.risk-medium {
+  color: #805500;
+  background: #fff0c2;
+}
+
+.risk-high {
+  color: #a12626;
+  background: #fee1e1;
+}
+
+.risk-unknown {
+  color: #526174;
+  background: #e7ebf0;
+}
+
+.vehicle-financials {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.vehicle-financials div {
+  min-width: 0;
+}
+
+.vehicle-financials span,
+.vehicle-financials strong {
+  display: block;
+}
+
+.vehicle-financials span {
+  color: #718197;
+  font-size: 10px;
+}
+
+.vehicle-financials strong {
+  margin-top: 2px;
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.vehicle-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 11px;
+  padding-top: 9px;
+  color: #6b798c;
+  border-top: 1px solid #e5eaf0;
+  font-size: 11px;
+}
+
+.candidate-good {
+  color: #147047;
+  font-weight: 700;
+}
+
+.candidate-review {
+  color: #9a6500;
+  font-weight: 700;
+}
+
+.error-message,
+.empty-message {
+  margin: 12px;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.error-message {
+  color: #a12626;
+  border: 1px solid #efb9b9;
+}
+
+.last-updated {
+  padding: 0 12px 12px;
+  color: #78879a;
+  font-size: 10px;
+  text-align: center;
+}

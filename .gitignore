@@ -1,0 +1,54 @@
+# OS
+.DS_Store
+
+# Build outputs
+*.class
+/out/
+/target/
+/build/
+
+# Java
+*.class
+out/
+target/
+build/
+
+# IDE / Editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Legacy module (keep locally, ignore in git & zips)
+Car/
+backup_Car_module.zip
+Car/
+
+# maven
+target/
+
+# kaggle
+kaggle.json
+**/kaggle.json
+.DS_Store
+**/.DS_Store
+
+*.pem
+*-key.pem
+
+.env
+
+.venv/
+venv/
+
+backend/target/
+
+frontend/dist/
+extension/dist/
+
+__pycache__/
+*.pyc
+
+node_modules/
